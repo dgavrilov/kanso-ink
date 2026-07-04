@@ -1,0 +1,504 @@
+@layer theme.ui {
+  :root {
+    color-scheme: dark;
+    --page-background: hsl(var(--kanso-bg0));
+    --text-color: hsl(var(--kanso-fg));
+
+    --primary-color: hsl(var(--kanso-blue2));
+    --secondary-color: hsl(var(--kanso-bg2));
+    --light-primary-color: hsl(var(--kanso-blue3));
+    --light-secondary-color: hsl(var(--kanso-bg4));
+    --primary-color-hover: hsl(var(--kanso-blue));
+    --primary-color-focus: hsl(var(--kanso-blue));
+    --primary-color-down: hsl(var(--kanso-blue3));
+    --primary-color-active: hsl(var(--kanso-blue2));
+    --secondary-color-hover: hsl(var(--kanso-bg3));
+    --secondary-color-focus: hsl(var(--kanso-bg3));
+    --secondary-color-down: hsl(var(--kanso-bg4));
+    --secondary-color-active: hsl(var(--kanso-bg2));
+
+    --input-background: hsl(var(--kanso-bg2));
+    --input-color: hsl(var(--kanso-fg));
+    --input-placeholder-color: hsl(var(--kanso-fg) / 25%);
+    --input-placeholder-focus-color: hsl(var(--kanso-fg) / 40%);
+    --input-error-placeholder-color: hsl(var(--kanso-pink));
+    --input-error-placeholder-focus-color: hsl(var(--kanso-pink) / 80%);
+
+    --focused-form-border-color: hsl(var(--kanso-bg4));
+    --focused-form-muted-border-color: hsl(var(--kanso-bg4) / 60%);
+    --focused-outline-color: hsl(var(--kanso-bg4) / 40%);
+
+    --link-color: hsl(var(--kanso-blue2));
+    --link-hover-color: hsl(var(--kanso-blue));
+
+    --highlight-background: hsl(var(--kanso-selection));
+    --highlight-color: hsl(var(--kanso-fg));
+    --input-highlight-background: hsl(var(--kanso-bg4) / 80%);
+    --input-highlight-color: hsl(var(--kanso-fg));
+
+    --loader-fill-color: rgba(255, 255, 255, 0.05);
+    --loader-line-color: hsl(var(--kanso-fg2));
+    --inverted-loader-fill-color: rgba(0, 0, 0, 0.1);
+    --inverted-loader-line-color: hsl(var(--kanso-bg2));
+
+    --red: hsl(var(--kanso-red));
+    --orange: hsl(var(--kanso-orange));
+    --yellow: hsl(var(--kanso-yellow));
+    --olive: hsl(var(--kanso-olive));
+    --green: hsl(var(--kanso-green));
+    --teal: hsl(var(--kanso-teal));
+    --blue: hsl(var(--kanso-blue3));
+    --violet: hsl(var(--kanso-violet));
+    --purple: hsl(var(--kanso-purple));
+    --pink: hsl(var(--kanso-pink));
+    --brown: hsl(var(--kanso-orange));
+    --grey: hsl(var(--kanso-fg2));
+    --black: hsl(var(--kanso-bg2));
+
+    --light-red: hsl(var(--kanso-pink));
+    --light-orange: hsl(var(--kanso-light-orange));
+    --light-yellow: hsl(var(--kanso-light-yellow));
+    --light-olive: hsl(var(--kanso-light-green));
+    --light-green: hsl(var(--kanso-light-green));
+    --light-teal: hsl(var(--kanso-light-teal));
+    --light-blue: hsl(var(--kanso-blue));
+    --light-violet: hsl(var(--kanso-purple));
+    --light-purple: hsl(var(--kanso-violet));
+    --light-pink: hsl(var(--kanso-pink));
+    --light-brown: hsl(var(--kanso-light-orange));
+    --light-grey: hsl(var(--kanso-fg2));
+    --light-black: hsl(var(--kanso-bg4));
+
+    --full-black: #000000;
+    --off-white: hsl(var(--kanso-bg4));
+    --dark-white: hsl(var(--kanso-bg3));
+    --mid-white: hsl(var(--kanso-bg2));
+    --white: hsl(var(--kanso-bg0));
+
+    --red-background: hsl(var(--kanso-red) / 12%);
+    --orange-background: hsl(var(--kanso-orange) / 12%);
+    --yellow-background: hsl(var(--kanso-yellow) / 12%);
+    --olive-background: hsl(var(--kanso-olive) / 12%);
+    --green-background: hsl(var(--kanso-green) / 12%);
+    --teal-background: hsl(var(--kanso-teal) / 12%);
+    --blue-background: hsl(var(--kanso-blue3) / 12%);
+    --violet-background: hsl(var(--kanso-violet) / 12%);
+    --purple-background: hsl(var(--kanso-purple) / 12%);
+    --pink-background: hsl(var(--kanso-pink) / 12%);
+    --brown-background: hsl(var(--kanso-orange) / 12%);
+
+    --red-header-color: hsl(var(--kanso-pink));
+    --orange-header-color: hsl(var(--kanso-light-orange));
+    --yellow-header-color: hsl(var(--kanso-light-yellow));
+    --olive-header-color: hsl(var(--kanso-light-green));
+    --green-header-color: hsl(var(--kanso-light-green));
+    --teal-header-color: hsl(var(--kanso-light-teal));
+    --blue-header-color: hsl(var(--kanso-blue));
+    --violet-header-color: hsl(var(--kanso-purple));
+    --purple-header-color: hsl(var(--kanso-violet));
+    --pink-header-color: hsl(var(--kanso-pink));
+    --brown-header-color: hsl(var(--kanso-light-orange));
+
+    --red-text-color: hsl(var(--kanso-red));
+    --orange-text-color: hsl(var(--kanso-orange));
+    --yellow-text-color: hsl(var(--kanso-yellow));
+    --olive-text-color: hsl(var(--kanso-olive));
+    --green-text-color: hsl(var(--kanso-green));
+    --teal-text-color: hsl(var(--kanso-teal));
+    --blue-text-color: hsl(var(--kanso-blue3));
+    --violet-text-color: hsl(var(--kanso-violet));
+    --purple-text-color: hsl(var(--kanso-purple));
+    --pink-text-color: hsl(var(--kanso-pink));
+    --brown-text-color: hsl(var(--kanso-orange));
+
+    --red-border-color: hsl(var(--kanso-red) / 50%);
+    --orange-border-color: hsl(var(--kanso-orange) / 50%);
+    --yellow-border-color: hsl(var(--kanso-yellow) / 50%);
+    --olive-border-color: hsl(var(--kanso-olive) / 50%);
+    --green-border-color: hsl(var(--kanso-green) / 50%);
+    --teal-border-color: hsl(var(--kanso-teal) / 50%);
+    --blue-border-color: hsl(var(--kanso-blue3) / 50%);
+    --violet-border-color: hsl(var(--kanso-violet) / 50%);
+    --purple-border-color: hsl(var(--kanso-purple) / 50%);
+    --pink-border-color: hsl(var(--kanso-pink) / 50%);
+    --brown-border-color: hsl(var(--kanso-orange) / 50%);
+
+    --subtle-transparent-black: rgba(255, 255, 255, 0.02);
+    --transparent-black: rgba(255, 255, 255, 0.04);
+    --strong-transparent-black: rgba(255, 255, 255, 0.08);
+    --very-strong-transparent-black: rgba(255, 255, 255, 0.12);
+    --subtle-transparent-white: rgba(0, 0, 0, 0.02);
+    --transparent-white: rgba(0, 0, 0, 0.04);
+    --strong-transparent-white: rgba(0, 0, 0, 0.1);
+
+    --subtle-gradient: linear-gradient(transparent, rgba(0, 0, 0, 0.15));
+    --subtle-shadow: 0px 1px 2px 0 rgba(0, 0, 0, 0.5);
+    --floating-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.4), 0px 2px 10px 0px rgba(0, 0, 0, 0.4);
+    --raised-shadow:
+      0 1.5px 3px -2px rgba(0, 0, 0, 0.6), 0 4px 6px rgba(0, 0, 0, 0.3), 0 8px 12px -1px rgba(0, 0, 0, 0.2);
+
+    --positive-color: hsl(var(--kanso-green));
+    --positive-background-color: hsl(var(--kanso-green) / 12%);
+    --positive-border-color: hsl(var(--kanso-green) / 45%);
+    --positive-header-color: hsl(var(--kanso-light-green) / 90%);
+    --positive-text-color: hsl(var(--kanso-light-green) / 90%);
+
+    --negative-color: hsl(var(--kanso-red));
+    --negative-background-color: hsl(var(--kanso-red) / 12%);
+    --negative-border-color: hsl(var(--kanso-red) / 45%);
+    --negative-header-color: hsl(var(--kanso-pink) / 90%);
+    --negative-text-color: hsl(var(--kanso-pink) / 90%);
+
+    --info-color: hsl(var(--kanso-blue3));
+    --info-background-color: hsl(var(--kanso-blue3) / 12%);
+    --info-border-color: hsl(var(--kanso-blue3) / 45%);
+    --info-header-color: hsl(var(--kanso-blue) / 90%);
+    --info-text-color: hsl(var(--kanso-blue) / 90%);
+
+    --warning-color: hsl(var(--kanso-yellow));
+    --warning-background-color: hsl(var(--kanso-yellow) / 12%);
+    --warning-border-color: hsl(var(--kanso-yellow) / 45%);
+    --warning-header-color: hsl(var(--kanso-yellow) / 90%);
+    --warning-text-color: hsl(var(--kanso-yellow) / 90%);
+
+    --success-color: var(--positive-color);
+    --success-background-color: var(--positive-background-color);
+    --success-border-color: var(--positive-border-color);
+    --success-header-color: var(--positive-header-color);
+    --success-text-color: var(--positive-text-color);
+    --error-color: var(--negative-color);
+    --error-background-color: var(--negative-background-color);
+    --error-border-color: var(--negative-border-color);
+    --error-header-color: var(--negative-header-color);
+    --error-text-color: var(--negative-text-color);
+
+    --dark-text-color: hsl(var(--kanso-fg) / 85%);
+    --muted-text-color: hsl(var(--kanso-fg) / 60%);
+    --light-text-color: hsl(var(--kanso-fg) / 40%);
+    --unselected-text-color: hsl(var(--kanso-fg) / 40%);
+    --hovered-text-color: hsl(var(--kanso-fg) / 80%);
+    --pressed-text-color: hsl(var(--kanso-fg) / 90%);
+    --selected-text-color: hsl(var(--kanso-fg) / 95%);
+    --disabled-text-color: hsl(var(--kanso-fg) / 30%);
+
+    --inverted-text-color: hsl(var(--kanso-bg0) / 90%);
+    --inverted-muted-text-color: hsl(var(--kanso-bg0) / 80%);
+    --inverted-light-text-color: hsl(var(--kanso-bg0) / 70%);
+    --inverted-unselected-text-color: hsl(var(--kanso-bg0) / 50%);
+    --inverted-hovered-text-color: hsl(var(--kanso-bg0));
+    --inverted-pressed-text-color: hsl(var(--kanso-bg0));
+    --inverted-selected-text-color: hsl(var(--kanso-bg0));
+    --inverted-disabled-text-color: hsl(var(--kanso-bg0) / 20%);
+
+    --border-color: hsl(var(--kanso-fg) / 10%);
+    --strong-border-color: hsl(var(--kanso-fg) / 18%);
+    --internal-border-color: hsl(var(--kanso-fg) / 8%);
+    --selected-border-color: hsl(var(--kanso-fg) / 30%);
+    --strong-selected-border-color: hsl(var(--kanso-fg) / 45%);
+    --disabled-border-color: hsl(var(--kanso-fg) / 40%);
+    --solid-internal-border-color: hsl(var(--kanso-bg2));
+    --solid-border-color: hsl(var(--kanso-bg4));
+    --solid-selected-border-color: hsl(var(--kanso-bg5));
+    --white-border-color: hsl(var(--kanso-fg) / 10%);
+    --selected-white-border-color: hsl(var(--kanso-fg) / 80%);
+    --solid-white-border-color: hsl(var(--kanso-bg5));
+    --selected-solid-white-border-color: hsl(var(--kanso-bg6));
+
+    --button-background: hsl(var(--kanso-bg4)) none;
+    --button-text-color: hsl(var(--kanso-fg));
+    --button-hover-background-color: hsl(var(--kanso-bg5));
+    --button-down-background-color: hsl(var(--kanso-bg3));
+    --button-active-background-color: hsl(var(--kanso-bg4));
+    --basic-button-hover-background: hsl(var(--kanso-bg3) / 60%) none;
+    --basic-button-down-background: hsl(var(--kanso-bg4) / 60%) none;
+
+    --kbd-background: hsl(var(--kanso-bg4));
+    --mark-background-color: hsl(var(--kanso-yellow) / 22%);
+    --mark-border-color: hsl(var(--kanso-yellow) / 40%);
+    --mark-color: hsl(var(--kanso-fg));
+
+    --header-text-color: hsl(var(--kanso-fg));
+
+    --input-down-background: hsl(var(--kanso-bg3));
+
+    --segment-background: hsl(var(--kanso-bg1));
+    --secondary-segment-background: hsl(var(--kanso-bg2));
+    --piled-segments-background: hsl(var(--kanso-bg2));
+    --grouped-segment-hover-background: hsl(var(--kanso-bg3));
+    --grouped-segment-group-segment-box-shadow:
+      0 0 0 1px hsl(var(--kanso-fg) / 8%),
+      0 1px 1px rgba(0, 0, 0, 0.2),
+      0 1.5px 3px -2px rgba(0, 0, 0, 0.4),
+      0 4px 6px rgba(0, 0, 0, 0.06),
+      0 8px 12px -1px rgba(0, 0, 0, 0.04);
+
+    --form-select-background: hsl(var(--kanso-bg2)) none;
+    --form-prompt-background: hsl(var(--kanso-bg1)) none;
+
+    --menu-background: hsl(var(--kanso-bg2)) none;
+    --vertical-menu-background: hsl(var(--kanso-bg0)) none;
+    --tabular-menu-active-background: hsl(var(--kanso-bg2) / 80%) none;
+
+    --message-background: hsl(var(--kanso-bg2) / 70%) none;
+
+    --popup-background: hsl(var(--kanso-bg2)) none;
+
+    --table-background: hsl(var(--kanso-bg1)) none;
+    --table-header-background: hsl(var(--kanso-bg4) / 40%) none;
+
+    --checkbox-background: hsl(var(--kanso-bg4));
+    --checkbox-pressed-background: hsl(var(--kanso-blue2) / 20%);
+    --checkbox-focus-background: hsl(var(--kanso-bg5));
+
+    --dropdown-menu-background: hsl(var(--kanso-bg1)) none;
+    --inline-dropdown-menu-background: hsl(var(--kanso-bg2)) none;
+
+    --modal-box-header-background: hsl(var(--kanso-bg2));
+    --modal-box-header-color: hsl(var(--kanso-fg));
+    --modal-box-header-border: 1px solid hsl(var(--kanso-fg) / 8%);
+    --modal-box-content-background: hsl(var(--kanso-bg2));
+    --modal-box-actions-background: hsl(var(--kanso-bg1));
+    --modal-box-actions-border: 1px solid hsl(var(--kanso-fg) / 8%);
+
+    --scrollbar-width: 8px;
+    --scrollbar-track-background: hsl(var(--kanso-fg) / 2%);
+    --scrollbar-thumb-background: hsl(var(--kanso-bg5) / 55%);
+    --scrollbar-thumb-hover-background: hsl(var(--kanso-bg5) / 80%);
+
+    --sidebar-color-scheme: dark;
+    --sidebar-background: hsl(var(--kanso-bg0));
+    --sidebar-border-right: 1px solid hsl(var(--kanso-fg) / 8%);
+    --sidebar-menu-item-inactive-background: hsl(var(--kanso-blue2) / 6%);
+    --sidebar-menu-item-active-background: hsl(var(--kanso-blue2) / 25%);
+    --sidebar-menu-section-color: hsl(var(--kanso-fg) / 40%);
+    --sidebar-menu-section-separator-color: hsl(var(--kanso-fg) / 8%);
+    --sidebar-menu-item-color: hsl(var(--kanso-fg) / 60%);
+    --sidebar-menu-active-item-color: hsl(var(--kanso-fg));
+    --sidebar-menu-action-color: hsl(var(--kanso-fg) / 30%);
+    --sidebar-menu-action-hover-color: hsl(var(--kanso-fg) / 60%);
+    --sidebar-sync-status-view-background: hsl(var(--kanso-bg0) / 50%);
+    --sidebar-sync-status-view-border-top: 1px solid hsl(var(--kanso-fg) / 8%);
+    --sidebar-sync-status-view-text-color: hsl(var(--kanso-fg) / 60%);
+    --sidebar-sync-status-view-detail-color: hsl(var(--kanso-fg) / 40%);
+    --sidebar-scrollbar-width: 6px;
+    --sidebar-scrollbar-track-background: hsl(var(--kanso-fg) / 2%);
+    --sidebar-scrollbar-thumb-background: hsl(var(--kanso-bg5) / 55%);
+    --sidebar-scrollbar-thumb-hover-background: hsl(var(--kanso-bg5) / 80%);
+    --sidebar-notification-view-background: hsl(var(--kanso-yellow));
+    --sidebar-notification-view-color: hsl(var(--kanso-bg0) / 90%);
+
+    --note-list-bar-background: hsl(var(--kanso-bg0));
+    --note-list-bar-border-right: 1px solid hsl(var(--kanso-fg) / 8%);
+    --note-list-bar-pinned-section-header-background: hsl(var(--kanso-bg2));
+    --note-list-bar-pinned-section-header-border-bottom: none;
+    --note-list-bar-pinned-section-footer-border-bottom: 4px solid hsl(var(--kanso-bg4));
+    --note-list-view-item-header-color: hsl(var(--kanso-fg));
+    --note-list-view-item-color: hsl(var(--kanso-fg) / 60%);
+    --note-list-view-item-separator-border: 1px solid hsl(var(--kanso-fg) / 8%);
+    --note-list-view-item-date-color: hsl(var(--kanso-blue2));
+    --note-list-view-item-tag-color: hsl(var(--kanso-blue3));
+    --note-list-view-item-selected-background: hsl(var(--kanso-blue2) / 15%);
+    --note-list-view-item-active-background: hsl(var(--kanso-blue2) / 25%);
+    --note-list-header-separator-border: none;
+    --note-search-bar-background: transparent;
+    --note-search-bar-border-bottom: 1px solid hsl(var(--kanso-fg) / 8%);
+    --note-search-bar-input-border: 1px solid transparent;
+    --note-search-bar-input-background: hsl(var(--kanso-bg2));
+
+    --editor-background: hsl(var(--kanso-bg0));
+    --editor-header-title-input-background: transparent;
+    --editor-floating-actions-background: hsl(var(--kanso-bg2) / 80%);
+    --editor-drawer-background: hsl(var(--kanso-bg2) / 90%);
+    --editor-drawer-border-left: 1px solid hsl(var(--kanso-fg) / 8%);
+    --note-tags-bar-input-background: transparent;
+
+    --header-note-menu-background: transparent;
+    --header-note-menu-color: hsl(var(--kanso-fg) / 40%);
+    --header-note-menu-action-item-active-background: hsl(var(--kanso-bg2));
+    --header-note-menu-action-item-active-border: 1px solid hsl(var(--kanso-bg4));
+    --header-note-menu-action-item-separator-border: 1px solid hsl(var(--kanso-fg) / 8%);
+    --header-note-menu-encrypt-button-color: hsl(var(--kanso-yellow));
+    --header-note-menu-encrypt-button-background: hsl(var(--kanso-yellow) / 12%);
+
+    --notification-item-background: hsl(var(--kanso-bg2) / 90%);
+
+    --preferences-sidebar-background: hsl(var(--kanso-bg0));
+    --preferences-view-background: hsl(var(--kanso-bg1));
+    --preferences-sidebar-item-active-background: hsl(var(--kanso-blue2) / 20%);
+
+    --label-basic-background: hsl(var(--kanso-bg4));
+    --toggle-handle-background: hsl(var(--kanso-fg));
+
+    --note-status-active: hsl(var(--kanso-blue3));
+    --note-status-onhold: hsl(var(--kanso-yellow));
+    --note-status-completed: hsl(var(--kanso-green));
+    --note-status-dropped: hsl(var(--kanso-red));
+
+    --task-progress-view-completed-color: hsl(var(--kanso-green));
+
+    --full-black-hover: hsl(var(--kanso-bg1));
+    --full-black-focus: hsl(var(--kanso-bg2));
+    --full-black-down: hsl(var(--kanso-bg3));
+    --full-black-active: hsl(var(--kanso-bg3));
+
+    --black-hover: hsl(var(--kanso-bg3));
+    --black-focus: hsl(var(--kanso-bg4));
+    --black-down: hsl(var(--kanso-bg5));
+    --black-active: hsl(var(--kanso-bg5));
+
+    --light-black-hover: hsl(var(--kanso-bg5));
+    --light-black-focus: hsl(var(--kanso-fg2));
+    --light-black-down: hsl(var(--kanso-fg2));
+    --light-black-active: hsl(var(--kanso-fg2));
+
+    --grey-hover: hsl(var(--kanso-fg));
+    --grey-focus: hsl(var(--kanso-fg) / 75%);
+    --grey-down: hsl(var(--kanso-fg));
+    --grey-active: hsl(var(--kanso-fg));
+
+    --white-hover: hsl(var(--kanso-bg1));
+    --white-focus: hsl(var(--kanso-bg2));
+    --white-down: hsl(var(--kanso-bg2) / 85%);
+    --white-active: hsl(var(--kanso-bg2) / 85%);
+
+    --off-white-hover: hsl(var(--kanso-bg5));
+    --off-white-focus: hsl(var(--kanso-bg5) / 85%);
+    --off-white-down: hsl(var(--kanso-bg4));
+    --off-white-active: hsl(var(--kanso-bg4));
+
+    --dark-white-hover: hsl(var(--kanso-bg4) / 85%);
+    --dark-white-focus: hsl(var(--kanso-bg4));
+    --dark-white-down: hsl(var(--kanso-bg4) / 85%);
+    --dark-white-active: hsl(var(--kanso-bg4) / 85%);
+
+    --mid-white-hover: hsl(var(--kanso-bg3));
+    --mid-white-focus: hsl(var(--kanso-bg4));
+    --mid-white-down: hsl(var(--kanso-bg2) / 85%);
+    --mid-white-active: hsl(var(--kanso-bg2) / 85%);
+
+    --red-hover: hsl(var(--kanso-pink));
+    --red-focus: hsl(var(--kanso-pink));
+    --red-down: hsl(var(--kanso-red));
+    --red-active: hsl(var(--kanso-red));
+
+    --orange-hover: hsl(var(--kanso-light-orange));
+    --orange-focus: hsl(var(--kanso-light-orange));
+    --orange-down: hsl(var(--kanso-orange));
+    --orange-active: hsl(var(--kanso-orange));
+
+    --yellow-hover: hsl(var(--kanso-light-yellow));
+    --yellow-focus: hsl(var(--kanso-light-yellow));
+    --yellow-down: hsl(var(--kanso-yellow));
+    --yellow-active: hsl(var(--kanso-yellow));
+
+    --olive-hover: hsl(var(--kanso-light-green));
+    --olive-focus: hsl(var(--kanso-light-green));
+    --olive-down: hsl(var(--kanso-olive));
+    --olive-active: hsl(var(--kanso-olive));
+
+    --green-hover: hsl(var(--kanso-light-green));
+    --green-focus: hsl(var(--kanso-light-green));
+    --green-down: hsl(var(--kanso-green));
+    --green-active: hsl(var(--kanso-green));
+
+    --teal-hover: hsl(var(--kanso-light-teal));
+    --teal-focus: hsl(var(--kanso-light-teal));
+    --teal-down: hsl(var(--kanso-teal));
+    --teal-active: hsl(var(--kanso-teal));
+
+    --blue-hover: hsl(var(--kanso-blue));
+    --blue-focus: hsl(var(--kanso-blue));
+    --blue-down: hsl(var(--kanso-blue2));
+    --blue-active: hsl(var(--kanso-blue2));
+
+    --violet-hover: hsl(var(--kanso-violet));
+    --violet-focus: hsl(var(--kanso-violet));
+    --violet-down: hsl(var(--kanso-purple));
+    --violet-active: hsl(var(--kanso-purple));
+
+    --purple-hover: hsl(var(--kanso-purple));
+    --purple-focus: hsl(var(--kanso-purple));
+    --purple-down: hsl(var(--kanso-violet));
+    --purple-active: hsl(var(--kanso-violet));
+
+    --pink-hover: hsl(var(--kanso-pink) / 85%);
+    --pink-focus: hsl(var(--kanso-pink) / 85%);
+    --pink-down: hsl(var(--kanso-red));
+    --pink-active: hsl(var(--kanso-red));
+
+    --brown-hover: hsl(var(--kanso-light-orange));
+    --brown-focus: hsl(var(--kanso-light-orange));
+    --brown-down: hsl(var(--kanso-orange));
+    --brown-active: hsl(var(--kanso-orange));
+
+    --light-red-hover: hsl(var(--kanso-pink));
+    --light-red-focus: hsl(var(--kanso-pink));
+    --light-red-down: hsl(var(--kanso-red));
+    --light-red-active: hsl(var(--kanso-red));
+
+    --light-orange-hover: hsl(var(--kanso-light-orange));
+    --light-orange-focus: hsl(var(--kanso-light-orange));
+    --light-orange-down: hsl(var(--kanso-orange));
+    --light-orange-active: hsl(var(--kanso-orange));
+
+    --light-yellow-hover: hsl(var(--kanso-light-yellow));
+    --light-yellow-focus: hsl(var(--kanso-light-yellow));
+    --light-yellow-down: hsl(var(--kanso-yellow));
+    --light-yellow-active: hsl(var(--kanso-yellow));
+
+    --light-olive-hover: hsl(var(--kanso-light-green));
+    --light-olive-focus: hsl(var(--kanso-light-green));
+    --light-olive-down: hsl(var(--kanso-olive));
+    --light-olive-active: hsl(var(--kanso-olive));
+
+    --light-green-hover: hsl(var(--kanso-light-green));
+    --light-green-focus: hsl(var(--kanso-light-green));
+    --light-green-down: hsl(var(--kanso-green));
+    --light-green-active: hsl(var(--kanso-green));
+
+    --light-teal-hover: hsl(var(--kanso-light-teal));
+    --light-teal-focus: hsl(var(--kanso-light-teal));
+    --light-teal-down: hsl(var(--kanso-teal));
+    --light-teal-active: hsl(var(--kanso-teal));
+
+    --light-blue-hover: hsl(var(--kanso-blue));
+    --light-blue-focus: hsl(var(--kanso-blue));
+    --light-blue-down: hsl(var(--kanso-blue2));
+    --light-blue-active: hsl(var(--kanso-blue2));
+
+    --light-violet-hover: hsl(var(--kanso-purple));
+    --light-violet-focus: hsl(var(--kanso-purple));
+    --light-violet-down: hsl(var(--kanso-violet));
+    --light-violet-active: hsl(var(--kanso-violet));
+
+    --light-purple-hover: hsl(var(--kanso-violet));
+    --light-purple-focus: hsl(var(--kanso-violet));
+    --light-purple-down: hsl(var(--kanso-purple));
+    --light-purple-active: hsl(var(--kanso-purple));
+
+    --light-pink-hover: hsl(var(--kanso-pink) / 85%);
+    --light-pink-focus: hsl(var(--kanso-pink) / 85%);
+    --light-pink-down: hsl(var(--kanso-red));
+    --light-pink-active: hsl(var(--kanso-red));
+
+    --light-brown-hover: hsl(var(--kanso-light-orange));
+    --light-brown-focus: hsl(var(--kanso-light-orange));
+    --light-brown-down: hsl(var(--kanso-orange));
+    --light-brown-active: hsl(var(--kanso-orange));
+
+    --light-grey-hover: hsl(var(--kanso-fg2));
+    --light-grey-focus: hsl(var(--kanso-fg2));
+    --light-grey-down: hsl(var(--kanso-bg5));
+    --light-grey-active: hsl(var(--kanso-bg5));
+  }
+
+  .editor-layout .internal-note-link {
+    --task-progress-view-foreground-color: var(--link-color);
+  }
+
+  .plugin-list-item-view .header .additional-info .latest-version.ui.label,
+  .preferences-sidebar.ui.secondary.vertical.pointing.menu .badge {
+    color: var(--sidebar-notification-view-color) !important;
+    background-color: var(--sidebar-notification-view-background) !important;
+  }
+}

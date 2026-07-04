@@ -1,0 +1,30 @@
+{
+  "name": "kanso-ink",
+  "version": "2.0.0",
+  "theme": true,
+  "themeAppearance": "dark",
+  "description": "Kanso Ink theme for Inkdrop",
+  "styleSheets": [
+    "palette.css",
+    "ui.css",
+    "syntax.css",
+    "preview.css"
+  ],
+  "main": "./lib/main.js",
+  "keywords": [
+    "inkdrop",
+    "theme"
+  ],
+  "repository": "https://github.com/dgavrilov/kanso-ink",
+  "author": "Dmitry Gavrilov <dmitry@gavrilov.me>",
+  "license": "BSD-3-Clause",
+  "scripts": {
+    "prepublishOnly": "generate-palette"
+  },
+  "devDependencies": {
+    "@inkdropapp/theme-dev-helpers": "^0.6.1"
+  },
+  "engines": {
+    "inkdrop": "^6.0.0"
+  }
+}

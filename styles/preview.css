@@ -1,0 +1,130 @@
+@layer theme.preview {
+  :root {
+    --mde-preview-heading-border-color: var(--base04);
+    --mde-preview-heading-muted-text-color: var(--base07);
+    --mde-preview-strong-color: var(--base02);
+    --mde-preview-link-color: var(--base12);
+    --mde-preview-blockquote-text-color: var(--base07);
+    --mde-preview-blockquote-border-color: var(--base04);
+    --mde-preview-hr-border-color: var(--base04);
+    --mde-preview-hr-background-color: var(--base01);
+    --mde-preview-inline-code-text-color: var(--base02);
+    --mde-preview-inline-code-background-color: rgba(255, 255, 255, 0.05);
+    --mde-preview-inline-code-border-width: 0px;
+    --mde-preview-inline-code-border-color: transparent;
+    --mde-preview-codeblock-text-color: var(--base02);
+    --mde-preview-codeblock-background-color: rgba(255, 255, 255, 0.03);
+    --mde-preview-codeblock-meta-background-color: rgba(255, 255, 255, 0.05);
+    --mde-preview-codeblock-border-color: transparent;
+    --mde-preview-table-head-text-color: var(--base08);
+    --mde-preview-table-head-background-color: color-mix(in srgb, var(--base01) 60%, transparent);
+    --mde-preview-table-border-color: var(--base04);
+    --mde-preview-table-row-background-color: color-mix(in srgb, var(--base01) 40%, transparent);
+    --mde-preview-table-row-border-color: var(--base04);
+    --mde-preview-table-row-stripe-background-color: color-mix(in srgb, var(--base04) 20%, transparent);
+    --mde-preview-image-background-color: color-mix(in srgb, var(--base01) 60%, transparent);
+    --mde-preview-inline-mark-text-color: var(--base02);
+    --mde-preview-inline-mark-background-color: color-mix(in srgb, var(--base0D) 30%, transparent);
+    --mde-preview-inline-mark-underline-color: var(--base0D);
+    --mde-preview-footnote-text-color: var(--base07);
+    --mde-preview-footnote-border-color: var(--base04);
+    --mde-preview-footnote-highlight-border-color: var(--base12);
+    --mde-preview-task-list-checked-color: currentColor;
+    --mde-preview-kbd-text-color: var(--base02);
+    --mde-preview-kbd-background-color: color-mix(in srgb, var(--base04) 30%, transparent);
+    --mde-preview-kbd-border-color: var(--base04);
+    --gfm-alert-note: var(--base0C);
+    --gfm-alert-tip: var(--base09);
+    --gfm-alert-important: var(--base0F);
+    --gfm-alert-warning: var(--base0D);
+    --gfm-alert-caution: var(--base0B);
+  }
+
+  .mde-preview {
+    --syntax-keyword-color: var(--base0A);
+    --syntax-control-keyword-color: var(--base0A);
+    --syntax-module-keyword-color: var(--base0A);
+    --syntax-definition-keyword-color: var(--base0A);
+    --syntax-operator-keyword-color: var(--base0A);
+    --syntax-string-color: var(--base09);
+    --syntax-comment-color: var(--base03);
+    --syntax-comment-font-style: italic;
+    --syntax-number-color: var(--base0F);
+    --syntax-variable-name-color: var(--base02);
+    --syntax-name-definition-color: var(--base0C);
+    --syntax-variable-name-function-color: var(--base0C);
+    --syntax-variable-name-definition-color: var(--base0C);
+    --syntax-class-name-color: var(--base10);
+    --syntax-operator-color: var(--base11);
+    --syntax-deref-operator-color: var(--base11);
+    --syntax-arithmetic-operator-color: var(--base08);
+    --syntax-logic-operator-color: var(--base08);
+    --syntax-bitwise-operator-color: var(--base11);
+    --syntax-compare-operator-color: var(--base08);
+    --syntax-update-operator-color: var(--base08);
+    --syntax-definition-operator-color: var(--base08);
+    --syntax-control-operator-color: var(--base11);
+    --syntax-type-operator-color: var(--base02);
+    --syntax-tag-name-color: var(--base08);
+    --syntax-attribute-name-color: var(--base0A);
+    --syntax-attribute-value-color: var(--base09);
+    --syntax-atom-color: var(--base11);
+    --syntax-bool-color: var(--base11);
+    --syntax-null-color: var(--base0F);
+    --syntax-literal-color: var(--base0F);
+    --syntax-character-color: var(--base0F);
+    --syntax-integer-color: var(--base0F);
+    --syntax-float-color: var(--base0F);
+    --syntax-unit-color: var(--base0F);
+    --syntax-regexp-color: var(--base0D);
+    --syntax-meta-color: var(--base0E);
+    --syntax-property-name-color: var(--base0C);
+    --syntax-property-name-function-color: var(--base0C);
+    --syntax-name-function-color: var(--base0C);
+    --syntax-macro-name-color: var(--base0C);
+    --syntax-name-constant-color: var(--base0D);
+    --syntax-variable-name-constant-color: var(--base0D);
+    --syntax-property-name-constant-color: var(--base0D);
+    --syntax-name-standard-color: var(--base0C);
+    --syntax-variable-name-standard-color: var(--base0C);
+    --syntax-property-name-standard-color: var(--base0C);
+    --syntax-namespace-color: var(--base10);
+    --syntax-label-name-color: var(--base0A);
+    --syntax-modifier-color: var(--base0A);
+    --syntax-heading-color: var(--base0C);
+    --syntax-link-color: var(--base0E);
+    --syntax-url-color: var(--base0C);
+    --syntax-color-color: var(--base09);
+    --syntax-separator-color: var(--base02);
+    --syntax-angle-bracket-color: var(--base07);
+    --syntax-square-bracket-color: var(--base02);
+    --syntax-paren-color: var(--base02);
+    --syntax-brace-color: var(--base02);
+    --syntax-bracket-color: var(--base02);
+    --syntax-punctuation-color: var(--base02);
+    --syntax-inserted-color: var(--base09);
+    --syntax-deleted-color: var(--base0B);
+    --syntax-changed-color: var(--base0D);
+    --syntax-annotation-color: var(--base0A);
+    --syntax-processing-instruction-color: var(--base03);
+    --syntax-invalid-color: var(--base0B);
+    --syntax-invalid-border-bottom: 1px dotted var(--base0B);
+  }
+
+  .mde-preview h1,
+  .mde-preview h2,
+  .mde-preview h3,
+  .mde-preview h4,
+  .mde-preview h5,
+  .mde-preview h6 {
+    font-weight: 600;
+  }
+
+  .mde-preview .task-list-item.checked {
+    color: var(--base03);
+  }
+
+  .mde-preview kbd {
+    font-size: 0.85em;
+  }
+}
