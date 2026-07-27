@@ -65,6 +65,7 @@
     --syntax-monospace-color: var(--base03);
 
     --syntax-separator-color: var(--base02);
+    --syntax-content-separator-color: var(--base03);
     --syntax-angle-bracket-color: var(--base07);
     --syntax-square-bracket-color: var(--base02);
     --syntax-paren-color: var(--base02);
