@@ -1337,7 +1337,7 @@
   "--syntax-heading-5-font-weight": "bold",
   "--syntax-heading-6-color": "hsl(196 17% 62%)",
   "--syntax-heading-6-font-weight": "bold",
-  "--syntax-content-separator-color": "hsl(329deg 86% 70%)",
+  "--syntax-content-separator-color": "hsl(216 4% 48%)",
   "--syntax-content-separator-font-weight": "bold",
   "--syntax-list-color": "hsl(155 4% 78%)",
   "--syntax-quote-color": "hsl(297 7% 61%)",
