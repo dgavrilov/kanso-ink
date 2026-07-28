@@ -1,6 +1,6 @@
 {
   "name": "kanso-ink",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Kanso Ink theme for Inkdrop",
   "keywords": [
     "inkdrop",
@@ -11,16 +11,16 @@
   "repository": "https://github.com/dgavrilov/kanso-ink",
   "main": "./lib/main.js",
   "scripts": {
-    "prepublishOnly": "npx generate-palette",
-    "fmt": "npx oxfmt",
-    "fmt:check": "npx oxfmt --check"
+    "prepublishOnly": "generate-palette"
   },
   "devDependencies": {
-    "@inkdropapp/theme-dev-helpers": "^0.6.1",
-    "oxfmt": "^0.60.0"
+    "@inkdropapp/theme-dev-helpers": "^0.6.1"
   },
   "engines": {
     "inkdrop": "^6.0.0"
+  },
+  "allowScripts": {
+    "puppeteer@25.4.0": true
   },
   "styleSheets": [
     "palette.css",
