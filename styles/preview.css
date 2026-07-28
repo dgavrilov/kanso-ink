@@ -16,7 +16,7 @@
     --mde-preview-codeblock-background-color: rgba(255, 255, 255, 0.03);
     --mde-preview-codeblock-meta-background-color: rgba(255, 255, 255, 0.05);
     --mde-preview-codeblock-border-color: transparent;
-    --mde-preview-table-head-text-color: var(--base08);
+    --mde-preview-table-head-text-color: var(--base02);
     --mde-preview-table-head-background-color: color-mix(in srgb, var(--base01) 60%, transparent);
     --mde-preview-table-border-color: var(--base04);
     --mde-preview-table-row-background-color: color-mix(in srgb, var(--base01) 40%, transparent);

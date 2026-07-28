@@ -125,7 +125,7 @@
     --md-codeblock-background-color: rgba(255, 255, 255, 0.03);
     --md-codeblock-border-color: transparent;
     --md-table-background-color: transparent;
-    --md-table-border-color: var(--base04);
+    --md-table-border-color: transparent;
     --md-inline-mark-background-color: color-mix(in srgb, var(--base0D) 30%, transparent);
     --md-inline-mark-underline-color: var(--base0D);
     --md-inline-mark-text-color: var(--base02);
