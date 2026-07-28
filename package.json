@@ -11,7 +11,7 @@
   "repository": "https://github.com/dgavrilov/kanso-ink",
   "main": "./lib/main.js",
   "scripts": {
-    "prepublishOnly": "generate-palette"
+    "prepublishOnly": "npx generate-palette"
   },
   "devDependencies": {
     "@inkdropapp/theme-dev-helpers": "^0.6.1"
