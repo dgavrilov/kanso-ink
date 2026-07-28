@@ -78,8 +78,6 @@
     --syntax-changed-color: var(--base0D);
 
     --syntax-annotation-color: var(--base0A);
-    /* Markdown formatting marks (incl. link brackets) are processing instructions;
-       currentColor = no own color, inherit the surrounding text */
     --syntax-processing-instruction-color: var(--syntax-url-color);
     --syntax-invalid-color: var(--base0B);
     --syntax-invalid-border-bottom: 1px dotted var(--base0B);
@@ -130,6 +128,7 @@
     --md-inline-mark-underline-color: var(--base0D);
     --md-inline-mark-text-color: var(--base02);
     --md-list-mark-color: var(--base0A);
+    --md-task-marker-font-weight: normal;
   }
 
   .editor {
