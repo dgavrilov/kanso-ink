@@ -11,9 +11,9 @@
   "repository": "https://github.com/dgavrilov/kanso-ink",
   "main": "./lib/main.js",
   "scripts": {
-    "prepublishOnly": "generate-palette",
-    "fmt": "oxfmt",
-    "fmt:check": "oxfmt --check"
+    "prepublishOnly": "npx generate-palette",
+    "fmt": "npx oxfmt",
+    "fmt:check": "npx oxfmt --check"
   },
   "devDependencies": {
     "@inkdropapp/theme-dev-helpers": "^0.6.1",
