@@ -498,4 +498,14 @@
     color: var(--sidebar-notification-view-color) !important;
     background-color: var(--sidebar-notification-view-background) !important;
   }
+
+  body.platform-win32,
+  body.platform-linux {
+    ::-webkit-scrollbar {
+      height: var(--scrollbar-width);
+    }
+    ::-webkit-scrollbar-corner {
+      background: var(--scrollbar-track-background);
+    }
+  }
 }
