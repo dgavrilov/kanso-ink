@@ -499,6 +499,10 @@
     background-color: var(--sidebar-notification-view-background) !important;
   }
 
+  .note-list-item-view {
+    cursor: pointer;
+  }
+
   body.platform-win32,
   body.platform-linux {
     ::-webkit-scrollbar {

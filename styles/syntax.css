@@ -191,5 +191,10 @@
     .cm-editor .tok-monospace {
       border-radius: 0;
     }
+
+    .cm-content {
+      cursor: text;
+      user-select: text;
+    }
   }
 }
