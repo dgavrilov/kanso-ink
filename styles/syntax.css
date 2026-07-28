@@ -62,7 +62,7 @@
     --syntax-modifier-color: var(--base0A);
     --syntax-definition-keyword-color: var(--base0A);
     --syntax-control-keyword-color: var(--syntax-definition-keyword-color);
-    --syntax-monospace-color: var(--base03);
+    --syntax-monospace-color: var(--base02);
 
     --syntax-separator-color: var(--base02);
     --syntax-content-separator-color: var(--base03);
@@ -190,6 +190,22 @@
     .cm-editor .md-inline-code,
     .cm-editor .tok-monospace {
       border-radius: 0;
+    }
+
+    .md-alert-note {
+      box-shadow: inset 0.2em 0px 0px 0px var(--gfm-alert-note) !important;
+    }
+    .md-alert-tip {
+      box-shadow: inset 0.2em 0px 0px 0px var(--gfm-alert-tip) !important;
+    }
+    .md-alert-important {
+      box-shadow: inset 0.2em 0px 0px 0px var(--gfm-alert-important) !important;
+    }
+    .md-alert-warning {
+      box-shadow: inset 0.2em 0px 0px 0px var(--gfm-alert-warning) !important;
+    }
+    .md-alert-caution {
+      box-shadow: inset 0.2em 0px 0px 0px var(--gfm-alert-caution) !important;
     }
 
     .cm-content {
