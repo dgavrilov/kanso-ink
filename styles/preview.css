@@ -120,9 +120,31 @@
     font-weight: 600;
   }
 
+  .mde-preview .task-list-item,
+  .mde-preview .task-list-item-checkbox {
+    cursor: pointer;
+  }
+
   .mde-preview .task-list-item.checked,
-  .mde-preview .task-list-item.checked * {
+  .mde-preview .task-list-item.checked > :not(ul, ol),
+  .mde-preview .task-list-item.checked > :not(ul, ol) * {
     color: var(--base03);
+  }
+
+  .mde-preview .task-list-item.checked > :is(ul, ol) {
+    display: inline-block;
+    box-sizing: border-box;
+    width: 100%;
+    vertical-align: top;
+    color: var(--text-color);
+  }
+
+  .mde-preview .task-list-item.checked > :is(ul, ol) > li:first-child > :first-child:not(input) {
+    margin-top: 0;
+  }
+
+  .mde-preview .task-list-item.checked > :is(ul, ol) > li:last-child > :last-child:not(input) {
+    margin-bottom: 0;
   }
 
   .mde-preview kbd {
