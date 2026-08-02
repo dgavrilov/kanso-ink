@@ -120,7 +120,8 @@
     font-weight: 600;
   }
 
-  .mde-preview .task-list-item.checked {
+  .mde-preview .task-list-item.checked,
+  .mde-preview .task-list-item.checked * {
     color: var(--base03);
   }
 

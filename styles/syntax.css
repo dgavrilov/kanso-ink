@@ -157,7 +157,8 @@
 
     .cm-editor .md-task-done-text,
     .cm-editor .md-task-done-text * {
-      color: var(--base03);
+      /* biome-ignore lint/complexity/noImportantStyles: Required to override the !important token colors (e.g. .tok-strong) inside completed tasks. */
+      color: var(--base03) !important;
     }
 
     .cm-editor .cm-newline {
