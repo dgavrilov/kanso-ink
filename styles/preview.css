@@ -147,6 +147,10 @@
     margin-bottom: 0;
   }
 
+  .mde-preview a :is(b, strong, em, i) {
+    color: inherit;
+  }
+
   .mde-preview kbd {
     font-size: 0.85em;
   }
