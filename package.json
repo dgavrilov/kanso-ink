@@ -6,9 +6,9 @@
     "inkdrop",
     "theme"
   ],
+  "repository": "https://github.com/dgavrilov/kanso-ink",
   "license": "BSD-3-Clause",
   "author": "Dmitry Gavrilov <dmitry@gavrilov.me>",
-  "repository": "https://github.com/dgavrilov/kanso-ink",
   "main": "./lib/main.js",
   "scripts": {
     "prepublishOnly": "npx generate-palette"

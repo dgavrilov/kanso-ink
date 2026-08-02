@@ -495,7 +495,9 @@
 
   .plugin-list-item-view .header .additional-info .latest-version.ui.label,
   .preferences-sidebar.ui.secondary.vertical.pointing.menu .badge {
+    /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
     color: var(--sidebar-notification-view-color) !important;
+    /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
     background-color: var(--sidebar-notification-view-background) !important;
   }
 

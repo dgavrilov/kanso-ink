@@ -147,6 +147,7 @@
     }
 
     .cm-editor .tok-strong {
+      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       color: var(--syntax-strong-color) !important;
     }
 
@@ -160,25 +161,35 @@
     }
 
     .cm-editor .cm-newline {
+      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       color: var(--editor-highlight-space-color) !important;
+      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       opacity: 0.4 !important;
+      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       font-size: 0.8em !important;
+      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       vertical-align: middle !important;
     }
     .cm-editor .cm-highlightSpace {
+      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       opacity: 0.4 !important;
       background-image: radial-gradient(
         circle at 50% 50%,
         var(--editor-highlight-space-color) 12%,
         transparent 12%
+        /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       ) !important;
+      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       background-size: 1em 1em !important;
+      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       background-position: center !important;
+      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       background-repeat: no-repeat !important;
     }
 
     .cm-editor .cm-highlightSpace:has(.md-inline-mark),
     .cm-editor .cm-highlightSpace:has(.md-inline-code) {
+      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       opacity: 1 !important;
     }
 
@@ -192,18 +203,23 @@
     }
 
     .md-alert-note {
+      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       box-shadow: inset 0.2em 0px 0px 0px var(--gfm-alert-note) !important;
     }
     .md-alert-tip {
+      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       box-shadow: inset 0.2em 0px 0px 0px var(--gfm-alert-tip) !important;
     }
     .md-alert-important {
+      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       box-shadow: inset 0.2em 0px 0px 0px var(--gfm-alert-important) !important;
     }
     .md-alert-warning {
+      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       box-shadow: inset 0.2em 0px 0px 0px var(--gfm-alert-warning) !important;
     }
     .md-alert-caution {
+      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       box-shadow: inset 0.2em 0px 0px 0px var(--gfm-alert-caution) !important;
     }
 
