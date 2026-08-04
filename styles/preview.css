@@ -41,6 +41,8 @@
   }
 
   .mde-preview {
+    cursor: auto;
+
     --syntax-keyword-color: var(--base0A);
     --syntax-control-keyword-color: var(--base0A);
     --syntax-module-keyword-color: var(--base0A);
@@ -118,11 +120,6 @@
   .mde-preview h5,
   .mde-preview h6 {
     font-weight: 600;
-  }
-
-  .mde-preview .task-list-item,
-  .mde-preview .task-list-item-checkbox {
-    cursor: pointer;
   }
 
   .mde-preview .task-list-item.checked,
