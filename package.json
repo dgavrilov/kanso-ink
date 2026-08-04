@@ -19,13 +19,6 @@
   "engines": {
     "inkdrop": "^6.0.0"
   },
-  "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "^11.20.0",
-      "onFail": "download"
-    }
-  },
   "styleSheets": [
     "palette.css",
     "ui.css",
