@@ -11,7 +11,7 @@
   "author": "Dmitry Gavrilov <dmitry@gavrilov.me>",
   "main": "./lib/main.js",
   "scripts": {
-    "prepublishOnly": "generate-palette"
+    "prepublishOnly": "./node_modules/.bin/generate-palette"
   },
   "devDependencies": {
     "@inkdropapp/theme-dev-helpers": "^0.6.2"
