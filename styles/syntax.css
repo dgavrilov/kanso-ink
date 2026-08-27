@@ -128,6 +128,8 @@
     --md-inline-mark-underline-color: var(--base0D);
     --md-inline-mark-text-color: var(--base02);
     --md-list-mark-color: var(--base0A);
+    --md-list-mark-2-color: var(--base0C);
+    --md-list-mark-3-color: var(--base09);
     --md-task-marker-font-weight: normal;
   }
 
