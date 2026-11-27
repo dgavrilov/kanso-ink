@@ -9,19 +9,23 @@
     --mde-preview-hr-border-color: var(--base04);
     --mde-preview-hr-background-color: var(--base01);
     --mde-preview-inline-code-text-color: var(--base02);
-    --mde-preview-inline-code-background-color: rgba(255, 255, 255, 0.05);
+    --mde-preview-inline-code-background-color: rgb(255 255 255 / 5%);
     --mde-preview-inline-code-border-width: 0px;
     --mde-preview-inline-code-border-color: transparent;
     --mde-preview-codeblock-text-color: var(--base02);
-    --mde-preview-codeblock-background-color: rgba(255, 255, 255, 0.03);
-    --mde-preview-codeblock-meta-background-color: rgba(255, 255, 255, 0.05);
+    --mde-preview-codeblock-background-color: rgb(255 255 255 / 3%);
+    --mde-preview-codeblock-meta-background-color: rgb(255 255 255 / 5%);
     --mde-preview-codeblock-border-color: transparent;
     --mde-preview-table-head-text-color: var(--base02);
     --mde-preview-table-head-background-color: color-mix(in srgb, var(--base01) 60%, transparent);
     --mde-preview-table-border-color: var(--base04);
     --mde-preview-table-row-background-color: color-mix(in srgb, var(--base01) 40%, transparent);
     --mde-preview-table-row-border-color: var(--base04);
-    --mde-preview-table-row-stripe-background-color: color-mix(in srgb, var(--base04) 20%, transparent);
+    --mde-preview-table-row-stripe-background-color: color-mix(
+      in srgb,
+      var(--base04) 20%,
+      transparent
+    );
     --mde-preview-image-background-color: color-mix(in srgb, var(--base01) 60%, transparent);
     --mde-preview-inline-mark-text-color: var(--base02);
     --mde-preview-inline-mark-background-color: color-mix(in srgb, var(--base0D) 30%, transparent);
@@ -29,7 +33,7 @@
     --mde-preview-footnote-text-color: var(--base07);
     --mde-preview-footnote-border-color: var(--base04);
     --mde-preview-footnote-highlight-border-color: var(--base12);
-    --mde-preview-task-list-checked-color: currentColor;
+    --mde-preview-task-list-checked-color: currentcolor;
     --mde-preview-kbd-text-color: var(--base02);
     --mde-preview-kbd-background-color: color-mix(in srgb, var(--base04) 30%, transparent);
     --mde-preview-kbd-border-color: var(--base04);

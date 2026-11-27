@@ -1,0 +1,23 @@
+{
+  "$schema": "https://unpkg.com/oxlint@1.95.0/configuration_schema.json",
+  "plugins": ["unicorn", "oxc"],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "error",
+    "perf": "error"
+  },
+  "rules": {
+    "eqeqeq": ["error", "always", { "null": "ignore" }],
+    "no-undef": "error",
+    "no-var": "error",
+    "prefer-const": "error"
+  },
+  "env": {
+    "builtin": true,
+    "browser": true,
+    "commonjs": true
+  },
+  "globals": {
+    "inkdrop": "readonly"
+  }
+}

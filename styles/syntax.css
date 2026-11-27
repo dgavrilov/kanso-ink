@@ -113,14 +113,18 @@
     --editor-completion-detail-color: var(--base03);
 
     --editor-search-match-background-color: color-mix(in srgb, var(--base0A) 30%, transparent);
-    --editor-search-match-selected-background-color: color-mix(in srgb, var(--base0A) 60%, transparent);
+    --editor-search-match-selected-background-color: color-mix(
+      in srgb,
+      var(--base0A) 60%,
+      transparent
+    );
     --editor-search-match-selected-outline: 1px solid var(--base0A);
 
-    --md-inline-code-background-color: rgba(255, 255, 255, 0.05);
+    --md-inline-code-background-color: rgb(255 255 255 / 5%);
     --md-inline-code-border-color: transparent;
     --md-inline-code-padding: 0;
     --md-inline-code-border-width: 0;
-    --md-codeblock-background-color: rgba(255, 255, 255, 0.03);
+    --md-codeblock-background-color: rgb(255 255 255 / 3%);
     --md-codeblock-border-color: transparent;
     --md-table-background-color: transparent;
     --md-table-border-color: transparent;
@@ -138,6 +142,7 @@
       opacity: 0.3;
       color: var(--base0C);
     }
+
     .cm-editor .md-quote-mark,
     .cm-editor .md-emphasis-mark,
     .cm-editor .md-strikethrough-mark {
@@ -149,7 +154,6 @@
     }
 
     .cm-editor .tok-strong {
-      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       color: var(--syntax-strong-color) !important;
     }
 
@@ -159,40 +163,30 @@
 
     .cm-editor .md-task-done-text,
     .cm-editor .md-task-done-text * {
-      /* biome-ignore lint/complexity/noImportantStyles: Required to override the !important token colors (e.g. .tok-strong) inside completed tasks. */
       color: var(--base03) !important;
     }
 
     .cm-editor .cm-newline {
-      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       color: var(--editor-highlight-space-color) !important;
-      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       opacity: 0.4 !important;
-      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       font-size: 0.8em !important;
-      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       vertical-align: middle !important;
     }
+
     .cm-editor .cm-highlightSpace {
-      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       opacity: 0.4 !important;
       background-image: radial-gradient(
         circle at 50% 50%,
         var(--editor-highlight-space-color) 12%,
         transparent 12%
-        /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       ) !important;
-      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       background-size: 1em 1em !important;
-      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       background-position: center !important;
-      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       background-repeat: no-repeat !important;
     }
 
     .cm-editor .cm-highlightSpace:has(.md-inline-mark),
     .cm-editor .cm-highlightSpace:has(.md-inline-code) {
-      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
       opacity: 1 !important;
     }
 
@@ -206,24 +200,23 @@
     }
 
     .md-alert-note {
-      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
-      box-shadow: inset 0.2em 0px 0px 0px var(--gfm-alert-note) !important;
+      box-shadow: inset 0.2em 0 0 0 var(--gfm-alert-note) !important;
     }
+
     .md-alert-tip {
-      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
-      box-shadow: inset 0.2em 0px 0px 0px var(--gfm-alert-tip) !important;
+      box-shadow: inset 0.2em 0 0 0 var(--gfm-alert-tip) !important;
     }
+
     .md-alert-important {
-      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
-      box-shadow: inset 0.2em 0px 0px 0px var(--gfm-alert-important) !important;
+      box-shadow: inset 0.2em 0 0 0 var(--gfm-alert-important) !important;
     }
+
     .md-alert-warning {
-      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
-      box-shadow: inset 0.2em 0px 0px 0px var(--gfm-alert-warning) !important;
+      box-shadow: inset 0.2em 0 0 0 var(--gfm-alert-warning) !important;
     }
+
     .md-alert-caution {
-      /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
-      box-shadow: inset 0.2em 0px 0px 0px var(--gfm-alert-caution) !important;
+      box-shadow: inset 0.2em 0 0 0 var(--gfm-alert-caution) !important;
     }
 
     .cm-content {

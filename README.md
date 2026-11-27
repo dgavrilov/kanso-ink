@@ -18,7 +18,9 @@ Then enable it in **Preferences → Themes**.
 
 ## Configuration
 
-The font family used for preview text can be changed in **Preferences → Themes → Plugin detail**: select the kanso-ink theme and set the **Font Family** option. It defaults to Inkdrop's built-in preview font.
+The font family used for preview text can be changed in **Preferences → Themes → Plugin detail**:
+select the kanso-ink theme and set the **Font Family** option. It defaults to Inkdrop's built-in
+preview font.
 
 ## Credits
 

@@ -36,9 +36,9 @@
     --input-highlight-background: hsl(var(--kanso-bg4) / 80%);
     --input-highlight-color: hsl(var(--kanso-fg));
 
-    --loader-fill-color: rgba(255, 255, 255, 0.05);
+    --loader-fill-color: rgb(255 255 255 / 5%);
     --loader-line-color: hsl(var(--kanso-fg2));
-    --inverted-loader-fill-color: rgba(0, 0, 0, 0.1);
+    --inverted-loader-fill-color: rgb(0 0 0 / 10%);
     --inverted-loader-line-color: hsl(var(--kanso-bg2));
 
     --red: hsl(var(--kanso-red));
@@ -69,7 +69,7 @@
     --light-grey: hsl(var(--kanso-fg2));
     --light-black: hsl(var(--kanso-bg4));
 
-    --full-black: #000000;
+    --full-black: #000;
     --off-white: hsl(var(--kanso-bg4));
     --dark-white: hsl(var(--kanso-bg3));
     --mid-white: hsl(var(--kanso-bg2));
@@ -123,19 +123,20 @@
     --pink-border-color: hsl(var(--kanso-pink) / 50%);
     --brown-border-color: hsl(var(--kanso-orange) / 50%);
 
-    --subtle-transparent-black: rgba(255, 255, 255, 0.02);
-    --transparent-black: rgba(255, 255, 255, 0.04);
-    --strong-transparent-black: rgba(255, 255, 255, 0.08);
-    --very-strong-transparent-black: rgba(255, 255, 255, 0.12);
-    --subtle-transparent-white: rgba(0, 0, 0, 0.02);
-    --transparent-white: rgba(0, 0, 0, 0.04);
-    --strong-transparent-white: rgba(0, 0, 0, 0.1);
+    --subtle-transparent-black: rgb(255 255 255 / 2%);
+    --transparent-black: rgb(255 255 255 / 4%);
+    --strong-transparent-black: rgb(255 255 255 / 8%);
+    --very-strong-transparent-black: rgb(255 255 255 / 12%);
+    --subtle-transparent-white: rgb(0 0 0 / 2%);
+    --transparent-white: rgb(0 0 0 / 4%);
+    --strong-transparent-white: rgb(0 0 0 / 10%);
 
-    --subtle-gradient: linear-gradient(transparent, rgba(0, 0, 0, 0.15));
-    --subtle-shadow: 0px 1px 2px 0 rgba(0, 0, 0, 0.5);
-    --floating-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.4), 0px 2px 10px 0px rgba(0, 0, 0, 0.4);
+    --subtle-gradient: linear-gradient(transparent, rgb(0 0 0 / 15%));
+    --subtle-shadow: 0px 1px 2px 0 rgb(0 0 0 / 50%);
+    --floating-shadow: 0px 2px 4px 0px rgb(0 0 0 / 40%), 0px 2px 10px 0px rgb(0 0 0 / 40%);
     --raised-shadow:
-      0 1.5px 3px -2px rgba(0, 0, 0, 0.6), 0 4px 6px rgba(0, 0, 0, 0.3), 0 8px 12px -1px rgba(0, 0, 0, 0.2);
+      0 1.5px 3px -2px rgb(0 0 0 / 60%), 0 4px 6px rgb(0 0 0 / 30%),
+      0 8px 12px -1px rgb(0 0 0 / 20%);
 
     --positive-color: hsl(var(--kanso-green));
     --positive-background-color: hsl(var(--kanso-green) / 12%);
@@ -226,8 +227,8 @@
     --piled-segments-background: hsl(var(--kanso-bg2));
     --grouped-segment-hover-background: hsl(var(--kanso-bg3));
     --grouped-segment-group-segment-box-shadow:
-      0 0 0 1px hsl(var(--kanso-fg) / 8%), 0 1px 1px rgba(0, 0, 0, 0.2), 0 1.5px 3px -2px rgba(0, 0, 0, 0.4),
-      0 4px 6px rgba(0, 0, 0, 0.06), 0 8px 12px -1px rgba(0, 0, 0, 0.04);
+      0 0 0 1px hsl(var(--kanso-fg) / 8%), 0 1px 1px rgb(0 0 0 / 20%),
+      0 1.5px 3px -2px rgb(0 0 0 / 40%), 0 4px 6px rgb(0 0 0 / 6%), 0 8px 12px -1px rgb(0 0 0 / 4%);
 
     --form-select-background: hsl(var(--kanso-bg2)) none;
     --form-prompt-background: hsl(var(--kanso-bg1)) none;
@@ -495,9 +496,7 @@
 
   .plugin-list-item-view .header .additional-info .latest-version.ui.label,
   .preferences-sidebar.ui.secondary.vertical.pointing.menu .badge {
-    /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
     color: var(--sidebar-notification-view-color) !important;
-    /* biome-ignore lint/complexity/noImportantStyles: Required to override upstream Inkdrop styles. */
     background-color: var(--sidebar-notification-view-background) !important;
   }
 
@@ -510,6 +509,7 @@
     ::-webkit-scrollbar {
       height: var(--scrollbar-width);
     }
+
     ::-webkit-scrollbar-corner {
       background: var(--scrollbar-track-background);
     }
