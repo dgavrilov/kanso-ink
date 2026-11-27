@@ -10,6 +10,7 @@
   --kanso-fg: 155 4% 78%; /* #c5c9c7  primary text */
   --kanso-fg2: 44 5% 60%; /* #9e9b93  muted / secondary text */
   --kanso-gray: 216 4% 48%; /* #75797f  comments, dimmed text */
+  --kanso-gray3: 218 4% 58%; /* #909398  operators, punctuation */
 
   --kanso-blue: 198 40% 64%; /* #7fb4ca  link hover, highlights */
   --kanso-blue2: 201 18% 48%; /* #658594  primary action, links */
@@ -23,6 +24,7 @@
   --kanso-violet2: 222 15% 60%; /* #8992a7  keyword */
   --kanso-purple: 257 15% 60%; /* #938aa9  type */
   --kanso-pink: 353 70% 65%; /* #e46876  error text, pink label */
+  --kanso-error: 359 52% 51%; /* #c34043  diagnostics error, git removed */
   --kanso-orange: 22 26% 60%; /* #b6927b  operator, brown */
   --kanso-orange2: 17 31% 60%; /* #b98d7b  meta, link */
   --kanso-olive: 91 13% 54%; /* #8a9a7b  string, olive */
@@ -35,7 +37,7 @@
 
   --kanso-selection: 205 39% 29%; /* #2d4f67  search / selection highlight */
   --kanso-visual: 215 36% 21%; /* #223249  visual-mode bg */
-  --kanso-whitespace: 225 32% 37%; /* #404f7d  unprintable characters */
+  --kanso-cursor: 40 10% 94%; /* #f2f1ef  editor caret */
 
   --base00: hsl(var(--kanso-fg)); /* caret, default fg */
   --base01: hsl(var(--kanso-bg2)); /* tooltip / panel bg */
@@ -48,14 +50,16 @@
   --base08: hsl(var(--kanso-yellow)); /* identifier, tag */
   --base09: hsl(var(--kanso-olive)); /* string */
   --base0A: hsl(var(--kanso-violet2)); /* keyword */
-  --base0B: hsl(var(--kanso-red)); /* error, strong */
+  --base0B: hsl(var(--kanso-red)); /* error, strong, regexp */
   --base0C: hsl(var(--kanso-blue3)); /* function, heading */
-  --base0D: hsl(var(--kanso-light-orange)); /* constant, changed */
+  --base0D: hsl(var(--kanso-light-orange)); /* changed, matching bracket */
   --base0E: hsl(var(--kanso-orange2)); /* meta, link */
   --base0F: hsl(var(--kanso-violet)); /* number */
   --base10: hsl(var(--kanso-aqua)); /* type, namespace */
   --base11: hsl(var(--kanso-orange)); /* operator, atom */
   --base12: hsl(var(--kanso-teal)); /* preview link */
+  --base13: hsl(var(--kanso-gray3)); /* operator, punctuation, preproc */
+  --base14: hsl(var(--kanso-error)); /* deleted, invalid */
 
   --hsl-neutral-50: var(--kanso-fg); /* #c5c9c7 */
   --hsl-neutral-100: 120 2% 65%;

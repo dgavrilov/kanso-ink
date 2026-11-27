@@ -8,28 +8,28 @@
     --syntax-name-definition-color: var(--base0C);
     --syntax-variable-name-function-color: var(--base0C);
     --syntax-class-name-color: var(--base10);
-    --syntax-operator-color: var(--base08);
-    --syntax-operator-keyword-color: var(--base08);
-    --syntax-deref-operator-color: var(--base11);
-    --syntax-arithmetic-operator-color: var(--base08);
-    --syntax-logic-operator-color: var(--base08);
-    --syntax-bitwise-operator-color: var(--base11);
-    --syntax-compare-operator-color: var(--base08);
-    --syntax-update-operator-color: var(--base08);
-    --syntax-definition-operator-color: var(--base08);
-    --syntax-control-operator-color: var(--base11);
+    --syntax-operator-color: var(--base13);
+    --syntax-operator-keyword-color: var(--base13);
+    --syntax-deref-operator-color: var(--base13);
+    --syntax-arithmetic-operator-color: var(--base13);
+    --syntax-logic-operator-color: var(--base13);
+    --syntax-bitwise-operator-color: var(--base13);
+    --syntax-compare-operator-color: var(--base13);
+    --syntax-update-operator-color: var(--base13);
+    --syntax-definition-operator-color: var(--base13);
+    --syntax-control-operator-color: var(--base13);
     --syntax-type-operator-color: var(--base02);
     --syntax-tag-name-color: var(--base08);
     --syntax-attribute-name-color: var(--base0A);
     --syntax-atom-color: var(--base11);
     --syntax-bool-color: var(--base11);
-    --syntax-meta-color: var(--base0E);
-    --syntax-property-name-color: var(--base0C);
+    --syntax-meta-color: var(--base13);
+    --syntax-property-name-color: var(--base0A);
     --syntax-heading-color: var(--base0C);
     --syntax-link-color: var(--base0E);
     --syntax-strong-color: var(--base0B);
     --syntax-emphasis-color: var(--base0C);
-    --syntax-quote-color: var(--base0F);
+    --syntax-quote-color: var(--base13);
 
     --syntax-name-function-color: var(--base0C);
     --syntax-property-name-function-color: var(--base0C);
@@ -37,9 +37,9 @@
     --syntax-namespace-color: var(--base10);
     --syntax-label-name-color: var(--base08);
 
-    --syntax-name-constant-color: var(--base0D);
-    --syntax-variable-name-constant-color: var(--base0D);
-    --syntax-property-name-constant-color: var(--base0D);
+    --syntax-name-constant-color: var(--base11);
+    --syntax-variable-name-constant-color: var(--base11);
+    --syntax-property-name-constant-color: var(--base11);
 
     --syntax-variable-name-definition-color: var(--base0C);
 
@@ -48,58 +48,64 @@
     --syntax-property-name-standard-color: var(--base0C);
 
     --syntax-literal-color: var(--base0F);
-    --syntax-character-color: var(--base0F);
+    --syntax-character-color: var(--base09);
     --syntax-integer-color: var(--base0F);
     --syntax-float-color: var(--base0F);
-    --syntax-null-color: var(--base0F);
+    --syntax-null-color: var(--base11);
     --syntax-unit-color: var(--base0F);
 
-    --syntax-regexp-color: var(--base0D);
+    --syntax-regexp-color: var(--base0B);
     --syntax-color-color: var(--base09);
     --syntax-url-color: var(--base0C);
     --syntax-attribute-value-color: var(--base09);
 
     --syntax-modifier-color: var(--base0A);
     --syntax-definition-keyword-color: var(--base0A);
+    --syntax-module-keyword-color: var(--base13);
     --syntax-control-keyword-color: var(--syntax-definition-keyword-color);
-    --syntax-monospace-color: var(--base02);
+    --syntax-monospace-color: var(--base09);
 
-    --syntax-separator-color: var(--base02);
+    --syntax-separator-color: var(--base13);
     --syntax-content-separator-color: var(--base03);
     --syntax-angle-bracket-color: var(--base07);
-    --syntax-square-bracket-color: var(--base02);
-    --syntax-paren-color: var(--base02);
-    --syntax-brace-color: var(--base02);
-    --syntax-bracket-color: var(--base02);
-    --syntax-punctuation-color: var(--base02);
+    --syntax-square-bracket-color: var(--base13);
+    --syntax-paren-color: var(--base13);
+    --syntax-brace-color: var(--base13);
+    --syntax-bracket-color: var(--base13);
+    --syntax-punctuation-color: var(--base13);
 
-    --syntax-inserted-color: var(--base09);
-    --syntax-deleted-color: var(--base0B);
+    --syntax-inserted-color: hsl(var(--kanso-green));
+    --syntax-deleted-color: var(--base14);
     --syntax-changed-color: var(--base0D);
 
     --syntax-annotation-color: var(--base0A);
     --syntax-processing-instruction-color: var(--syntax-url-color);
-    --syntax-invalid-color: var(--base0B);
-    --syntax-invalid-border-bottom: 1px dotted var(--base0B);
+    --syntax-invalid-color: var(--base14);
+    --syntax-invalid-border-bottom: 1px dotted var(--base14);
 
     --editor-background-color: transparent;
     --editor-foreground-color: var(--base02);
-    --editor-caret-color: var(--base00);
+    --editor-caret-color: hsl(var(--kanso-cursor));
     --editor-selection-background: var(--base05);
     --editor-focused-selection-background: var(--base04);
 
     --editor-gutter-background-color: transparent;
     --editor-gutter-border-right: 1px solid hsl(0deg 0% 100% / 8%);
-    --editor-gutter-color: color-mix(in srgb, var(--base03) 60%, transparent);
+    --editor-gutter-color: hsl(var(--kanso-bg6));
 
     --editor-active-line-background-color: color-mix(in srgb, var(--base06), transparent 70%);
+    --editor-active-line-gutter-background-color: var(--editor-active-line-background-color);
     --editor-matching-bracket-outline: none;
-    --editor-matching-bracket-background-color: var(--base04);
+    --editor-matching-bracket-background-color: transparent;
+    --editor-nonmatching-bracket-outline: 1px solid var(--base03);
+    --editor-selection-match-background-color: hsl(var(--kanso-visual));
 
-    --editor-spelling-error-color: var(--base0B);
+    --editor-spelling-error-color: var(--base14);
     --editor-placeholder-color: color-mix(in srgb, var(--base03) 50%, transparent);
     --editor-trailing-space-background-color: transparent;
-    --editor-highlight-space-color: hsl(var(--kanso-whitespace));
+    --editor-highlight-space-color: hsl(var(--kanso-bg5));
+    --editor-special-char-color: var(--editor-highlight-space-color);
+    --editor-nes-ghost-color: var(--base03);
 
     --editor-tooltip-background-color: var(--base01);
     --editor-tooltip-border-color: var(--base04);
@@ -112,13 +118,9 @@
     --editor-completion-matched-text-color: var(--base08);
     --editor-completion-detail-color: var(--base03);
 
-    --editor-search-match-background-color: color-mix(in srgb, var(--base0A) 30%, transparent);
-    --editor-search-match-selected-background-color: color-mix(
-      in srgb,
-      var(--base0A) 60%,
-      transparent
-    );
-    --editor-search-match-selected-outline: 1px solid var(--base0A);
+    --editor-search-match-background-color: hsl(var(--kanso-selection));
+    --editor-search-match-selected-background-color: hsl(var(--kanso-selection));
+    --editor-search-match-selected-outline: 1px solid hsl(var(--kanso-fg) / 50%);
 
     --md-inline-code-background-color: rgb(255 255 255 / 5%);
     --md-inline-code-border-color: transparent;
@@ -149,12 +151,12 @@
       opacity: 0.6;
     }
 
-    .cm-editor .md-strikethrough-mark {
-      color: var(--base03);
-    }
-
     .cm-editor .tok-strong {
       color: var(--syntax-strong-color) !important;
+    }
+
+    .cm-editor .md-strikethrough-mark {
+      color: var(--base03);
     }
 
     .cm-editor .tok-strikethrough {
@@ -197,6 +199,12 @@
     .cm-editor .md-inline-code,
     .cm-editor .tok-monospace {
       border-radius: 0;
+    }
+
+    .cm-editor .cm-matchingBracket,
+    .cm-editor .cm-matchingBracket * {
+      color: var(--base0D) !important;
+      font-weight: bold;
     }
 
     .md-alert-note {

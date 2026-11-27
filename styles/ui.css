@@ -23,6 +23,8 @@
     --input-placeholder-focus-color: hsl(var(--kanso-fg) / 40%);
     --input-error-placeholder-color: hsl(var(--kanso-pink));
     --input-error-placeholder-focus-color: hsl(var(--kanso-pink) / 80%);
+    --input-placeholder-error-color: var(--input-error-placeholder-color);
+    --input-placeholder-error-focus-color: var(--input-error-placeholder-focus-color);
 
     --focused-form-border-color: hsl(var(--kanso-bg4));
     --focused-form-muted-border-color: hsl(var(--kanso-bg4) / 60%);
@@ -127,9 +129,9 @@
     --transparent-black: rgb(255 255 255 / 4%);
     --strong-transparent-black: rgb(255 255 255 / 8%);
     --very-strong-transparent-black: rgb(255 255 255 / 12%);
-    --subtle-transparent-white: rgb(0 0 0 / 2%);
-    --transparent-white: rgb(0 0 0 / 4%);
-    --strong-transparent-white: rgb(0 0 0 / 10%);
+    --subtle-transparent-white: rgb(255 255 255 / 3%);
+    --transparent-white: rgb(255 255 255 / 6%);
+    --strong-transparent-white: rgb(255 255 255 / 10%);
 
     --subtle-gradient: linear-gradient(transparent, rgb(0 0 0 / 15%));
     --subtle-shadow: 0px 1px 2px 0 rgb(0 0 0 / 50%);
@@ -143,12 +145,20 @@
     --positive-border-color: hsl(var(--kanso-green) / 45%);
     --positive-header-color: hsl(var(--kanso-light-green) / 90%);
     --positive-text-color: hsl(var(--kanso-light-green) / 90%);
+    --positive-color-hover: hsl(var(--kanso-light-green));
+    --positive-color-focus: hsl(var(--kanso-light-green));
+    --positive-color-down: hsl(var(--kanso-green));
+    --positive-color-active: hsl(var(--kanso-green));
 
     --negative-color: hsl(var(--kanso-red));
     --negative-background-color: hsl(var(--kanso-red) / 12%);
     --negative-border-color: hsl(var(--kanso-red) / 45%);
     --negative-header-color: hsl(var(--kanso-pink) / 90%);
     --negative-text-color: hsl(var(--kanso-pink) / 90%);
+    --negative-color-hover: hsl(var(--kanso-pink));
+    --negative-color-focus: hsl(var(--kanso-pink));
+    --negative-color-down: hsl(var(--kanso-red));
+    --negative-color-active: hsl(var(--kanso-red));
 
     --info-color: hsl(var(--kanso-blue3));
     --info-background-color: hsl(var(--kanso-blue3) / 12%);
@@ -247,9 +257,12 @@
     --checkbox-background: hsl(var(--kanso-bg4));
     --checkbox-pressed-background: hsl(var(--kanso-blue2) / 20%);
     --checkbox-focus-background: hsl(var(--kanso-bg5));
+    --checkbox-disabled-label-color: hsl(var(--kanso-fg));
 
     --dropdown-menu-background: hsl(var(--kanso-bg1)) none;
     --inline-dropdown-menu-background: hsl(var(--kanso-bg2)) none;
+    --dropdown-error-item-hover-background: hsl(var(--kanso-red) / 12%);
+    --dropdown-error-item-active-background: hsl(var(--kanso-red) / 20%);
 
     --modal-box-header-background: hsl(var(--kanso-bg2));
     --modal-box-header-color: hsl(var(--kanso-fg));
@@ -325,6 +338,8 @@
     --preferences-sidebar-item-active-background: hsl(var(--kanso-blue2) / 20%);
 
     --label-basic-background: hsl(var(--kanso-bg4));
+    --label-hover-background-color: hsl(var(--kanso-bg5));
+    --label-active-hover-background-color: hsl(var(--kanso-bg6));
     --toggle-handle-background: hsl(var(--kanso-fg));
 
     --note-status-active: hsl(var(--kanso-blue3));
@@ -333,6 +348,9 @@
     --note-status-dropped: hsl(var(--kanso-red));
 
     --task-progress-view-completed-color: hsl(var(--kanso-green));
+    --task-progress-view-foreground-color: hsl(var(--kanso-fg) / 60%);
+    --task-progress-view-border-color: hsl(var(--kanso-fg) / 10%);
+    --task-progress-view-background-color: hsl(var(--kanso-bg0) / 30%);
 
     --full-black-hover: hsl(var(--kanso-bg1));
     --full-black-focus: hsl(var(--kanso-bg2));

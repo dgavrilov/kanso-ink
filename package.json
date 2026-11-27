@@ -1,6 +1,6 @@
 {
   "name": "kanso-ink",
-  "version": "2.0.6",
+  "version": "2.0.7",
   "description": "Kanso Ink theme for Inkdrop",
   "keywords": [
     "inkdrop",
@@ -17,7 +17,7 @@
     "prepublishOnly": "./node_modules/.bin/generate-palette"
   },
   "devDependencies": {
-    "@inkdropapp/theme-dev-helpers": "^0.6.2",
+    "@inkdropapp/theme-dev-helpers": "^0.7.2",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
     "stylelint": "^18.1.0",
